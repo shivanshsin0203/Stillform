@@ -6,27 +6,26 @@ A Windows desktop studio for 4K still and live wallpapers, custom clocks, and ro
 
 ![Windows 11](https://img.shields.io/badge/Windows-11-2761a4) ![x64](https://img.shields.io/badge/architecture-x64-555566) ![.NET Framework 4.8](https://img.shields.io/badge/.NET_Framework-4.8-5634a6) ![App license unspecified](https://img.shields.io/badge/app_license-unspecified-655f65) [![Latest release](https://img.shields.io/github/v/release/shivanshsin0203/Stillform)](https://github.com/shivanshsin0203/Stillform/releases/latest) [![Release downloads](https://img.shields.io/github/downloads/shivanshsin0203/Stillform/total)](https://github.com/shivanshsin0203/Stillform/releases)
 
-**[Download for Windows](https://github.com/shivanshsin0203/Stillform/releases/latest)** · **[Explore the website](https://shivanshsin0203.github.io/Stillform/)** · **[Wallpaper credits](CREDITS.md)**
+**[Download for Windows](https://github.com/shivanshsin0203/Stillform/releases/download/v4.0.0/Stillform-Windows-x64.exe)** · **[GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest)** · **[Explore the website](https://shivanshsin0203.github.io/Stillform/)** · **[Wallpaper credits](CREDITS.md)**
 
 ![Stillform’s native studio showing Jupiter with clock, playback, icon and taskbar controls](docs/assets/build4-studio.jpg)
 
 ## Download and run
 
-1. On the [latest GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest), expand **Assets** and download **Stillform-v4.0.0-win-x64.zip**. Choose the packaged ZIP for the runnable app.
-2. Right-click the ZIP, select **Extract All**, and open **Stillform.exe** from the extracted folder. **Keep the executable and the entire themes folder together.**
-3. The executable is unsigned. If Windows SmartScreen appears, verify the ZIP against **SHA256SUMS.txt** from the release. If you trust your verified copy, select **More info → Run anyway**, where your device policy allows it.
+Click **Download for Windows** and open **Stillform-Windows-x64.exe**. The portable app verifies and unpacks its wallpaper files and license notices into `%LOCALAPPDATA%\Stillform\Starter\jupiter-v4` on first launch and opens the studio. Keep the executable anywhere you can open it.
 
-The public package includes *Jupiter in Rotation*, with a 3840 × 2160 PNG still and matching muted video. The development collection has 10 Dark anime, 9 Cars, 9 Planets, 9 Sci-fi, 6 Games and 6 Sports wallpapers. The other 48 entries have publisher links in the credits.
+Use the ZIP from the [GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest) if you want to edit the theme folder. Extract it and keep `Stillform.exe` beside `themes/`. Both downloads include *Jupiter in Rotation* with a 3840 × 2160 still and a matching muted video. The [credits](CREDITS.md) link to all 49 themes used during development.
 
-| Download | ZIP size | Extracted files | SHA-256 |
-| --- | ---: | ---: | --- |
-| Jupiter · still + live | 14.54 MiB | 15.05 MiB | `eabf772e54c5bc629e6dadd6649d51b726fd4fde91a49cb9e6b49226aaf96259` |
+| Download | Size | SHA-256 |
+| --- | ---: | --- |
+| One-file executable | 15.1 MiB | `3018f8ff6c06585e3697f79c4900f3420d4da6cf9111ec1110b572013541ee0c` |
+| Editable ZIP | 14.54 MiB | `eabf772e54c5bc629e6dadd6649d51b726fd4fde91a49cb9e6b49226aaf96259` |
 
-Build 4 validates both media files when it opens a theme. This release has one complete package. Select **Still** for the lowest resource use.
+The build is unsigned. If SmartScreen prompts you, compare the download with the corresponding checksum from the release before deciding whether to open it.
 
 ## System requirements
 
-Windows 11 x64, .NET Framework 4.8, and room for the ZIP and its extracted contents. Windows 11 includes .NET Framework 4.8 or later. A GPU with hardware video decoding is recommended for 4K Live. Windows N editions can require Microsoft’s Media Feature Pack.
+Windows 11 x64, .NET Framework 4.8, and room for the downloaded file and its unpacked assets. Windows 11 includes .NET Framework 4.8 or later. A GPU with hardware video decoding is recommended for 4K Live. Windows N editions can require Microsoft’s Media Feature Pack.
 
 ## Features
 
@@ -127,9 +126,11 @@ $result.ExitCode
 
 The build uses the Windows .NET Framework compiler and embeds the artwork, fonts, and shader. The catalog, wallpapers and calibration clip sit beside the app under `themes/`. The self-test checks every theme, clock and taskbar control, then exercises wallpaper attachment and restoration twice in invisible windows owned by Stillform. A successful check returns 0. Run **Stillform.exe** normally to open the studio.
 
+To build the one-file edition from the public source, run `.\tools\build-portable.ps1`. The output is `bin\Stillform-Windows-x64.exe`.
+
 ## Safety, privacy and uninstall
 
-Stillform runs as the current user. It installs no service, driver, or startup entry and sends no usage telemetry. Publisher links open in your browser when selected. To uninstall the portable edition, choose **Quit**, then delete the extracted folder. Choose **Restore desktop** at any time to undo the shell changes.
+Stillform runs as the current user. It installs no service, driver, or startup entry and sends no usage telemetry. Publisher links open in your browser when selected. To remove the single-file edition, choose **Quit**, then delete the executable and optionally its local data folder at `%LOCALAPPDATA%\Stillform\Starter\jupiter-v4`. For the ZIP edition, delete the extracted folder after quitting. Choose **Restore desktop** at any time to undo the shell changes.
 
 ## Troubleshooting
 
