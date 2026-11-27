@@ -180,3 +180,6 @@ meter::-webkit-meter-optimum-value { background: var(--cyan); }
 meter.live::-webkit-meter-optimum-value { background: var(--accent); }
 meter::-moz-meter-bar { background: var(--cyan); }
 meter.live::-moz-meter-bar { background: var(--accent); }
+
+.guide-grid > *, .custom-grid > *, .download-grid > * { min-width: 0; }
+@media (min-width: 716px) { .nav-toggle { display: none; } }
