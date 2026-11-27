@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0b13">
+  <meta name="description" content="Stillform is a Windows 11 desktop studio for 4K wallpapers, a custom clock, and rounded taskbar groups. Explore Build 4 and download it on GitHub.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stillform · Windows Desktop Studio">
+  <meta property="og:description" content="4K wallpapers, a custom clock, and a taskbar shaped around what you use.">
+  <meta property="og:image" content="https://shivanshsin0203.github.io/Stillform/assets/hero-night-run.jpg">
+  <title>Stillform · Windows Desktop Studio</title>
+  <link rel="icon" href="assets/stillform.ico">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast">
+    <div class="wrap nav">
+      <a class="brand" href="#main"><img src="assets/mark.png" alt="" width="32" height="32">Stillform</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+      <nav aria-label="Main navigation" id="navlinks">
+        <a href="#features">Features</a><a href="#gallery">Gallery</a><a href="#download">Download</a><a href="#guide">How to use</a><a href="#engine">How it works</a><a href="#customize">Customize</a><a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="hero-art" src="assets/hero-night-run.jpg" alt="" fetchpriority="high">
+      <div class="wrap hero-content">
+        <p class="eyebrow"><span></span> Windows 11 desktop studio</p>
+        <h1 id="headline">Your desktop<br><em>in motion.</em></h1>
+        <p>4K wallpapers, a clock with character, and a taskbar pared down to what you use. Set up the whole desktop from one studio.</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/shivanshsin0203/Stillform/releases/tag/v4.0.0">Download for Windows</a>
+          <a class="button quiet" href="https://github.com/shivanshsin0203/Stillform"><img class="giticon" src="assets/github.svg" alt="">View on GitHub</a>
+        </div>
+        <p class="build-meta">Build 4.0.0 <span>·</span> Windows 11 x64 <span>·</span> <span data-release-size>14.54 MiB ZIP</span></p>
+      </div>
+      <span class="art-label">Original artwork for Stillform</span>
+    </section>
+    <div class="spec-band">
+      <div class="wrap spec-grid">
+        <div><strong>3840 × 2160</strong><span>Included wallpaper resolution</span></div>
+        <div><strong>Still / Live</strong><span>Two ways to set the scene</span></div>
+        <div><strong>Four typefaces</strong><span>Pick your desktop clock</span></div>
+        <div><strong>One click</strong><span>Restore your desktop</span></div>
+      </div>
+    </div>
+    <section class="wrap section" id="features">
+      <p class="eyebrow"><span></span> Features</p><h2>Set up the whole scene.</h2>
+      <div class="feature-grid">
+        <article><span class="feature-icon" aria-hidden="true">◉</span><h3>Still or Live</h3><p>Use a sharp still or play a muted 4K loop. Search or browse the library and expand the preview before you apply it.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">▭</span><h3>Rounded taskbar</h3><p>Choose Windows default or Rounded groups. Toggle the Weather widget and Date, battery &amp; tray separately.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◷</span><h3>Clock styles</h3><p>Center the weekday, put the time on the left, or turn the clock off. Pick Classic, Cinzel Decorative, Lobster, or Audiowide.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◇</span><h3>Hide desktop icons</h3><p>Give the wallpaper the whole desktop. Restore brings the icons back with your files and their positions intact.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">↶</span><h3>Restore from the tray</h3><p>See the applied scene, edit it, browse, restore, or quit. A session helper releases the temporary shell changes when the app exits.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">ϟ</span><h3>Battery-aware playback</h3><p>The desktop uses the matching still on battery, on lock or suspend, or while a maximized or fullscreen app covers it.</p></article>
+      </div>
+    </section>
+    <section class="gallery-section" id="gallery">
+      <div class="wrap section">
+        <div class="section-head"><div><p class="eyebrow"><span></span> Wallpapers</p><h2>Find your next scene.</h2></div><p>Jupiter ships with the public build. Browse all 49 development entries by collection and open the other wallpapers on their publishers’ pages.</p></div>
+        <div class="collection-filters" id="filters" aria-label="Filter wallpaper collection"></div>
+        <div id="wallpapers" class="wallpapers"></div>
+        <div class="gallery-bottom"><p id="gallery-count" role="status"></p><button type="button" class="button quiet" id="gallery-more">Show more wallpapers</button></div>
+        <p class="fine">Collection art illustrates each genre. The linked publisher pages show the original theme artwork.</p>
+        <noscript><p>Enable JavaScript to filter the catalog. <a href="https://svs.gsfc.nasa.gov/12021/">View the included Jupiter wallpaper</a>.</p></noscript>
+      </div>
+    </section>
+    <section class="wrap section" id="download">
+      <div class="section-head"><div><p class="eyebrow"><span></span> Download</p><h2>Get Stillform.</h2></div><p>Windows 11 x64 · .NET Framework 4.8 or later. A GPU with hardware video decoding is recommended for 4K Live.</p></div>
+      <div class="download-grid">
+        <article class="package featured"><p class="eyebrow">Public release</p><h3>Jupiter Edition</h3><p>Includes the complete studio and tray controls, with the 4K Jupiter still and its matching live loop.</p>
+          <p class="package-meta" id="package-details" data-release-size>14.54 MiB download · 15.05 MiB extracted</p>
+          <a class="button primary" href="https://github.com/shivanshsin0203/Stillform/releases/tag/v4.0.0">Open GitHub Release</a>
+          <details><summary>ZIP checksum (SHA-256)</summary><p id="release-sha">eabf772e54c5bc629e6dadd6649d51b726fd4fde91a49cb9e6b49226aaf96259</p></details>
+        </article>
+        <article class="package"><p class="eyebrow">Theme library</p><h3>Full 4K collection</h3><p>The development library includes 49 stills and matching videos. Visit the wallpaper publishers for the additional packs.</p><a class="button quiet" href="#gallery">Browse wallpaper sources</a></article>
+      </div>
+      <div class="notice"><strong>Extract the ZIP first.</strong> Keep <code>Stillform.exe</code> beside the <code>themes</code> folder and run it from the extracted folder. The build is unsigned. If SmartScreen prompts you, verify the ZIP checksum against the GitHub release before choosing whether to run it.</div>
+    </section>
+    <section class="performance" id="performance">
+      <div class="wrap section"><div class="section-head"><div><p class="eyebrow"><span></span> Resource usage</p><h2>What it uses.</h2></div><p>Still uses less memory. Live use depends on the display, video decoder, and whether the studio is open.</p></div><div class="table-scroll" tabindex="0" aria-label="Scrollable Build 4 measurements">
+        <table><caption>Build 4 averages with the 4K Jupiter wallpaper</caption><thead><tr><th scope="col">Output</th><th scope="col">Wallpaper</th><th scope="col">Studio</th><th scope="col">RAM (MiB)</th><th scope="col">CPU</th><th scope="col">GPU engine</th></tr></thead>
+        <tbody><tr><td>1080p</td><td>Still</td><td>Hidden</td><td>205.0 <meter class="still" value="205.0" min="0" max="1400" aria-hidden="true"></meter></td><td>0.01%</td><td>0.00%</td></tr>
+        <tr><td>1080p</td><td>Still</td><td>Open</td><td>203.8 <meter class="still" value="203.8" min="0" max="1400" aria-hidden="true"></meter></td><td>0.03%</td><td>0.00%</td></tr>
+        <tr><td>1080p</td><td>Live</td><td>Hidden</td><td>794.4 <meter class="live" value="794.4" min="0" max="1400" aria-hidden="true"></meter></td><td>1.61%</td><td>26.64%</td></tr>
+        <tr><td>1080p</td><td>Live</td><td>Open</td><td>1,139.5 <meter class="live" value="1139.5" min="0" max="1400" aria-hidden="true"></meter></td><td>3.32%</td><td>35.81%</td></tr>
+        <tr><td>4K</td><td>Still</td><td>Hidden</td><td>330.4 <meter class="still" value="330.4" min="0" max="1400" aria-hidden="true"></meter></td><td>0.01%</td><td>0.00%</td></tr>
+        <tr><td>4K</td><td>Still</td><td>Open</td><td>332.8 <meter class="still" value="332.8" min="0" max="1400" aria-hidden="true"></meter></td><td>0.00%</td><td>0.00%</td></tr>
+        <tr><td>4K</td><td>Live</td><td>Hidden</td><td>948.3 <meter class="live" value="948.3" min="0" max="1400" aria-hidden="true"></meter></td><td>2.17%</td><td>27.13%</td></tr>
+        <tr><td>4K</td><td>Live</td><td>Open</td><td>1,332.8 <meter class="live" value="1332.8" min="0" max="1400" aria-hidden="true"></meter></td><td>2.05%</td><td>34.22%</td></tr></tbody></table>
+      </div>
+      <details><summary>Measurement method</summary><p>We measured the 49-theme development build with Jupiter selected on Windows 11 (build 26200), on a Core i5-13420H laptop with Intel UHD and RTX 4050 Laptop graphics. Each scenario used nine one-second samples after six seconds of warm-up. The physical panel is 1080p. The test drew both 1920 × 1080 and 3840 × 2160 offscreen, with the matching preview either open or hidden.</p><p>RAM is the main process’s private working set. CPU is normalized across 12 logical processors. GPU is the busiest process-attributed engine. The figures exclude Explorer, the optional taskbar helper, the physical display compositor and GPU memory. A displayed zero is rounded.</p></details></div>
+    </section>
+    <section class="wrap section" id="guide">
+      <p class="eyebrow"><span></span> Quick start</p><h2>From ZIP to desktop.</h2>
+      <div class="guide-grid">
+        <figure>
+          <div class="guide-shot"><img id="guide-image" src="assets/build4-studio.jpg" width="1184" height="792" loading="lazy" alt="Stillform on Windows previewing Jupiter with a centered clock and desktop appearance options"></div>
+          <figcaption id="guide-caption">Studio with the included 4K Jupiter wallpaper.</figcaption>
+          <div class="collection-filters guide-controls" aria-label="Choose a Stillform screenshot">
+            <button type="button" data-screenshot="studio" aria-pressed="true">Studio</button>
+            <button type="button" data-screenshot="gallery" aria-pressed="false">Library</button>
+            <button type="button" data-screenshot="desktop" aria-pressed="false">Applied desktop</button>
+            <button type="button" data-screenshot="tray" aria-pressed="false">Tray</button>
+          </div>
+        </figure>
+        <div>
+          <ol class="steps"><li><h3>Extract and open</h3><p>Get the ZIP from GitHub Releases. Extract it and open Stillform.exe.</p></li><li><h3>Set the scene</h3><p>Preview a wallpaper and choose Still or Live. Adjust the clock, taskbar, and icons in Appearance.</p></li><li><h3>Apply and restore</h3><p>Click Apply to desktop. Click Stillform in the notification area to edit, browse, or restore. If you hid the tray, reopen the executable.</p></li></ol>
+          <div class="keys"><h3>Keyboard shortcuts</h3><p><kbd>Ctrl</kbd> + <kbd>F</kbd> Search <span>·</span> <kbd>↑ ↓ ← →</kbd> then <kbd>Enter</kbd> Open a tile <span>·</span> <kbd>Esc</kbd> Close preview or tray panel</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="engine" id="engine">
+      <div class="wrap section">
+        <p class="eyebrow"><span></span> Under the hood</p><h2>How it works.</h2>
+        <p class="section-copy">Stillform uses C# and WPF on .NET Framework 4.8. It creates the wallpaper layer on the primary display. Windows keeps the underlying wallpaper or slideshow available to restore.</p>
+        <ol class="diagram"><li><b>Wallpaper layer</b><span>Center-crops the scene to match the display and draws it behind the icons.</span></li><li><b>Taskbar region</b><span>Shapes Windows’ own taskbar according to its visible buttons.</span></li><li><b>Session helper</b><span>Owns temporary shell changes and cleans up when the studio disconnects.</span></li><li><b>Restore</b><span>Removes the layer and returns the Windows taskbar and icons.</span></li></ol>
+        <p class="section-copy">On the first video playback, the app checks five reference shades to detect lifted blacks in the Windows decoder. When needed, it corrects that range during playback.</p>
+      </div>
+    </section>
+    <section class="wrap section" id="customize">
+      <p class="eyebrow"><span></span> Customize</p><h2>Bring your own artwork.</h2>
+      <div class="custom-grid">
+        <div><p>With Stillform closed, create a folder under <code>themes/</code> with a still image, thumbnail and muted MP4. Add a matching entry to <code>themes/catalog.json</code>. Start from the included Jupiter entry for the accepted source format.</p><pre><code>themes/
+└── your-theme/
+    ├── still.jpg
+    ├── thumb.jpg
+    └── live.mp4</code></pre>
+        <p>The still can also be named <code>still.png</code>. Replace <code>live.mp4</code> with a compatible higher-resolution copy while the app is closed.</p></div>
+        <div><pre aria-label="Example catalog entry"><code>{
+  "Id": "your-theme",
+  "Title": "Your theme",
+  "Group": "Planets",
+  "Width": 3840,
+  "Height": 2160,
+  "Credit": "Publisher or author",
+  "Page": "https://motionbgs.com/your-theme"
+}</code></pre><p>Build 4 validates the source hostname. The supported publisher hosts are MotionBGs and NASA’s Scientific Visualization Studio. Use the actual publisher page for your theme.</p></div>
+      </div>
+      <p class="notice"><strong>Safety and privacy.</strong> Stillform runs as your Windows user. The app uses no service, driver, startup entry, or network telemetry. Use Restore desktop or Quit before deleting the extracted folder.</p>
+    </section>
+    <section class="faq" id="faq"><div class="wrap section">
+      <p class="eyebrow"><span></span> Troubleshooting</p><h2>Frequently asked questions.</h2>
+      <details><summary>Why is Live mode showing a still?</summary><p>Check whether the laptop is on battery or an app covers the primary desktop. Windows N editions may also need the Media Feature Pack. Live playback depends on Windows’ ability to decode the video.</p></details>
+      <details><summary>What if the wallpaper disappears after a display change?</summary><p>Open Stillform and reapply the scene after Explorer restarts or you reconnect a monitor.</p></details>
+      <details><summary>How do I reopen the studio after hiding the tray?</summary><p>Run Stillform.exe again. The existing studio opens so you can edit or restore the desktop.</p></details>
+      <details><summary>What’s included in the public ZIP?</summary><p>It includes the Windows studio and NASA’s Jupiter in Rotation wallpaper in Still and Live. The other development themes are linked in the gallery.</p></details>
+    </div></section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#main"><img src="assets/mark.png" alt="" width="32" height="32">Stillform</a>
+    <p><a href="https://svs.gsfc.nasa.gov/12021/">Jupiter by NASA Goddard / STScI</a> · <a href="https://motionbgs.com/">MotionBGs wallpaper sources</a> · <a href="assets/Audiowide-OFL.txt">Audiowide / SIL OFL</a>. Third-party artwork retains its original rights. Stillform source is published without a public software license.</p>
+    <a href="https://github.com/shivanshsin0203/Stillform">GitHub</a>
+  </footer>
+  <dialog id="wallpaper-preview" aria-labelledby="preview-title">
+    <button type="button" class="close-dialog" aria-label="Close wallpaper preview">×</button>
+    <img id="preview-image" alt="">
+    <div class="dialog-content"><p class="eyebrow" id="preview-group"></p><h2 id="preview-title"></h2><p id="preview-description"></p><a class="button primary" id="preview-source" href="https://svs.gsfc.nasa.gov/12021/">Open publisher page</a><video id="preview-video" controls muted playsinline loop preload="none" poster="assets/jupiter-scene.webp" hidden><source src="assets/jupiter-preview.mp4" type="video/mp4"></video></div>
+  </dialog>
+</body>
+</html>

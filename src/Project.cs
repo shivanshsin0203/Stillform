@@ -12,7 +12,7 @@ namespace Stillform {
   public string Id {get;set;} public string Group {get;set;} public string Title {get;set;}
   public string Description {get;set;} public string Credit {get;set;} public string Page {get;set;}
   public int Width {get;set;} public int Height {get;set;}
-  public string Asset(string name){return Path.Combine(BundledGallery.ThemesDirectory,Id,name);}
+  public string Asset(string name){return Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"themes",Id,name);}
   public string PosterPath {
    get {
     string png=Asset("still.png");
@@ -22,7 +22,7 @@ namespace Stillform {
  }
  internal static class Catalog {
   internal static Theme[] Read(){
-   string file=Path.Combine(BundledGallery.ThemesDirectory,"catalog.json");
+   string file=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"themes","catalog.json");
    var items=new JavaScriptSerializer().Deserialize<Theme[]>(File.ReadAllText(file));
    if(items==null||items.Length==0)throw new InvalidDataException("The theme catalog is empty.");
    var ids=new HashSet<string>(StringComparer.OrdinalIgnoreCase);

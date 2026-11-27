@@ -34,7 +34,7 @@ namespace Stillform {
     if(probe!=null)return;
     // Exercise the same WPF H.264 decoder as the wallpaper. Screenshots of
     // arbitrary scenes cannot tell intentional gray shadows from lifted black.
-    string path=Path.Combine(BundledGallery.ThemesDirectory,"playback-levels.mp4");
+    string path=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"themes","playback-levels.mp4");
     if(!File.Exists(path)){Finish(false);return;}
     probe=new MediaPlayer{IsMuted=true,Volume=0};
     probe.MediaFailed+=ProbeFailed;

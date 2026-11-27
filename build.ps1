@@ -1,9 +1,4 @@
 $ErrorActionPreference='Stop'
-$payload=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot 'payload')).Path
-$mediaResources=foreach($file in Get-ChildItem -LiteralPath $payload -Recurse -File){
- $relative=$file.FullName.Substring($payload.Length+1).Replace('\','.')
- '/resource:'+$file.FullName+',starter.'+$relative
-}
 $framework=Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319'
 $compiler=Join-Path $framework 'csc.exe'
 if(!(Test-Path $compiler)){throw 'Install Windows .NET Framework 4.8 or later to build Stillform.'}
@@ -27,7 +22,7 @@ try {
    $writer.AddResource('brand/'+$name,$stream,$true)
   }
  }finally{$writer.Dispose()}
- & $compiler /nologo /target:winexe /platform:x64 /optimize+ /out:Stillform.exe /win32icon:src\brand\stillform.ico /win32manifest:src\app.manifest /resource:src\Gallery.xaml,Gallery.xaml /resource:src\QuickPanel.xaml,QuickPanel.xaml /resource:src\VideoLevels.ps,VideoLevels.ps "/resource:$appResources,Stillform.g.resources" @flags @mediaResources src\BundledGallery.cs src\BundledMedia.cs src\Project.cs src\Desktop.cs src\DesktopClock.cs src\Appearance.cs src\VideoLevels.cs src\StudioGallery.cs src\StudioTray.cs src\App.cs
+ & $compiler /nologo /target:winexe /platform:x64 /optimize+ /out:Stillform.exe /win32icon:src\brand\stillform.ico /win32manifest:src\app.manifest /resource:src\Gallery.xaml,Gallery.xaml /resource:src\QuickPanel.xaml,QuickPanel.xaml /resource:src\VideoLevels.ps,VideoLevels.ps "/resource:$appResources,Stillform.g.resources" @flags src\Project.cs src\Desktop.cs src\DesktopClock.cs src\Appearance.cs src\VideoLevels.cs src\StudioGallery.cs src\StudioTray.cs src\App.cs
  if($LASTEXITCODE){throw 'Compilation failed.'}
 }finally{[IO.File]::Delete($appResources);Pop-Location}
 

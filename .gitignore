@@ -1,4 +1,23 @@
-/Stillform.exe
-/bin/
-/obj/
-*.pdb
+bin/
+obj/
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+/.release/
+/.build4/
+/nextbuild.md
+
+# Personal development media stays local. Only the credited public theme is tracked.
+/themes/*
+!/themes/jupiter/
+!/themes/playback-levels.mp4
+!/themes/catalog.json
+/themes/jupiter/*
+!/themes/jupiter/still.png
+!/themes/jupiter/live.mp4
+!/themes/jupiter/thumb.jpg
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp

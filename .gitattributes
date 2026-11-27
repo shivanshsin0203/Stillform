@@ -3,6 +3,8 @@ payload/** -text
 *.ico binary
 *.png binary
 *.jpg binary
+*.webp binary
 *.ttf binary
 *.mp4 binary
+*.exe binary
 src/VideoLevels.ps binary

@@ -1,5 +1,0 @@
-Jupiter in Rotation
-NASA's Goddard Space Flight Center and the Space Telescope Science Institute
-https://svs.gsfc.nasa.gov/12021/
-
-Embedded clock fonts: Audiowide, Cinzel Decorative and Lobster. The accompanying SIL Open Font License files contain the copyright notices and permissions.
