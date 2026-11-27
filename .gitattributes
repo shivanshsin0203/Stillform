@@ -1,0 +1,8 @@
+* text=auto
+payload/** -text
+*.ico binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.mp4 binary
+src/VideoLevels.ps binary

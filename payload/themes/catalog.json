@@ -1,0 +1,12 @@
+[
+  {
+    "Id": "jupiter",
+    "Group": "Planets",
+    "Title": "Jupiter in Rotation",
+    "Description": "Hubble observations of Jupiter",
+    "Credit": "NASA Goddard / Space Telescope Science Institute",
+    "Page": "https://svs.gsfc.nasa.gov/12021/",
+    "Width": 3840,
+    "Height": 2160
+  }
+]
