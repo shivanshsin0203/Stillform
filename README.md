@@ -6,22 +6,22 @@ A Windows desktop studio for 4K still and live wallpapers, custom clocks, and ro
 
 ![Windows 11](https://img.shields.io/badge/Windows-11-2761a4) ![x64](https://img.shields.io/badge/architecture-x64-555566) ![.NET Framework 4.8](https://img.shields.io/badge/.NET_Framework-4.8-5634a6) ![App license unspecified](https://img.shields.io/badge/app_license-unspecified-655f65) [![Latest release](https://img.shields.io/github/v/release/shivanshsin0203/Stillform)](https://github.com/shivanshsin0203/Stillform/releases/latest) [![Release downloads](https://img.shields.io/github/downloads/shivanshsin0203/Stillform/total)](https://github.com/shivanshsin0203/Stillform/releases)
 
-**[Download for Windows](https://github.com/shivanshsin0203/Stillform/releases/download/v4.0.0/Stillform-Windows-x64.exe)** · **[GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest)** · **[Explore the website](https://shivanshsin0203.github.io/Stillform/)** · **[Wallpaper credits](CREDITS.md)**
+**[Download for Windows](https://github.com/shivanshsin0203/Stillform/releases/download/v4.1.0/Stillform-Windows-x64.exe)** · **[GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest)** · **[Explore the website](https://shivanshsin0203.github.io/Stillform/)** · **[Wallpaper credits](CREDITS.md)**
 
 ![Stillform’s native studio showing Jupiter with clock, playback, icon and taskbar controls](docs/assets/build4-studio.jpg)
 
 ## Download and run
 
-Click **Download for Windows** and open **Stillform-Windows-x64.exe**. The portable app verifies and unpacks its wallpaper files and license notices into `%LOCALAPPDATA%\Stillform\Starter\jupiter-v4` on first launch and opens the studio. Keep the executable anywhere you can open it.
+Open **Stillform-Windows-x64.exe** and choose **Download full library**. Jupiter is available immediately. Stillform downloads the other 48 wallpapers directly from MotionBGs, including their still images and live videos (about 1.5 GB total). After installation, all 49 work offline. You can stop the download and resume by quitting and reopening Stillform. Completed wallpapers stay installed.
 
-Use the ZIP from the [GitHub release](https://github.com/shivanshsin0203/Stillform/releases/latest) if you want to edit the theme folder. Extract it and keep `Stillform.exe` beside `themes/`. Both downloads include *Jupiter in Rotation* with a 3840 × 2160 still and a matching muted video. The [credits](CREDITS.md) link to all 49 themes used during development.
+If you are upgrading, quit the previous version from its tray icon before opening the new file. No manual extraction or folder setup is required. The [older editable ZIP](https://github.com/shivanshsin0203/Stillform/releases/tag/v4.0.0) includes only Jupiter. [Wallpaper credits](CREDITS.md)
 
 | Download | Size | SHA-256 |
 | --- | ---: | --- |
-| One-file executable | 15.1 MiB | `3018f8ff6c06585e3697f79c4900f3420d4da6cf9111ec1110b572013541ee0c` |
-| Editable ZIP | 14.54 MiB | `eabf772e54c5bc629e6dadd6649d51b726fd4fde91a49cb9e6b49226aaf96259` |
+| One-file executable | 15.1 MiB | `093d3d72fa7162a12d93b307237b8db5b5ecd3f96401dfc4d509cfa985d57a96` |
+| Legacy v4.0 editable ZIP | 14.54 MiB | `eabf772e54c5bc629e6dadd6649d51b726fd4fde91a49cb9e6b49226aaf96259` |
 
-The build is unsigned. If SmartScreen prompts you, compare the download with the corresponding checksum from the release before deciding whether to open it.
+This executable is unsigned, so Windows SmartScreen may show an unknown-publisher warning. The release checksum lets you check that the file matches the published download. [How SmartScreen assesses downloads](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
 
 ## System requirements
 

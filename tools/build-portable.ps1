@@ -19,6 +19,21 @@ foreach($pair in @(@('Project.cs',2),@('VideoLevels.cs',1))){
  if(([regex]::Matches($old,[regex]::Escape($find))).Count -ne $pair[1]){throw "Media path changed in $($pair[0])"}
  [IO.File]::WriteAllText($path,$old.Replace($find,'BundledGallery.ThemesDirectory'),$utf8)
 }
+# The installer runs before the studio reads its catalog. Only the portable build
+# offers network installation; the folder edition reads its adjacent catalog.
+foreach($name in 'PublisherLibrary.cs','wallpaper-sources.json'){
+ Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination $src -Force
+}
+$appFile=Join-Path $src 'App.cs'
+$app=[IO.File]::ReadAllText($appFile)
+if(!$app.Contains('var themes=Catalog.Read();')){throw 'Unknown app startup'}
+[IO.File]::WriteAllText($appFile,$app.Replace('var themes=Catalog.Read();','if(!check)PublisherLibrary.Offer();var themes=Catalog.Read();'),$utf8)
+$catalogFile=Join-Path $src 'Project.cs'
+$code=[IO.File]::ReadAllText($catalogFile)
+$line='var items=new JavaScriptSerializer().Deserialize<Theme[]>(File.ReadAllText(file));'
+if(!$code.Contains($line)){throw 'Unknown catalog reader'}
+$code=$code.Replace('string file=Path.Combine(BundledGallery.ThemesDirectory,"catalog.json");','').Replace($line,'var items=PublisherLibrary.Installed();')
+[IO.File]::WriteAllText($catalogFile,$code,$utf8)
 $catalog=[IO.File]::ReadAllText((Join-Path $project 'themes/catalog.json')) | ConvertFrom-Json
 $entry=@($catalog | Where-Object { $_.Id -eq 'jupiter' -and $_.Page -eq 'https://svs.gsfc.nasa.gov/12021/' })
 if($entry.Count -ne 1){throw 'Expected credited Jupiter pack'}
@@ -45,7 +60,7 @@ $meta+='  internal sealed class Entry { internal readonly string Path,Resource,S
 $meta+='  internal static readonly Entry[] Files = new[]{'+"`r`n"+($entries -join "`r`n")+"`r`n  };`r`n } }`r`n"
 [IO.File]::WriteAllText((Join-Path $src 'BundledMedia.cs'),$meta,$utf8)
 $existing=[IO.File]::ReadAllText((Join-Path $project 'build.ps1'))
-$replacement='@flags @mediaResources src\BundledGallery.cs src\BundledMedia.cs src\Project.cs'
+$replacement='@flags @mediaResources /resource:src\wallpaper-sources.json,wallpaper-sources.json src\PublisherLibrary.cs src\BundledGallery.cs src\BundledMedia.cs src\Project.cs'
 if(!$existing.Contains('@flags src\Project.cs')){throw 'Unexpected compiler invocation'}
 $add='$mediaResources=@('+(($resources | ForEach-Object { "'"+$_.Replace("'","''")+"'" }) -join ',')+")`r`n"
 [IO.File]::WriteAllText((Join-Path $build 'build.ps1'),$add+$existing.Replace('@flags src\Project.cs',$replacement),$utf8)

@@ -6,9 +6,18 @@ using System.Security.Cryptography;
 namespace Stillform {
  internal static class BundledGallery {
   static readonly string adjacent = Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"themes");
-  static readonly bool hasLocalCatalog = File.Exists(Path.Combine(adjacent,"catalog.json"));
+  static readonly bool hasLocalCatalog = UseAdjacentCatalog();
+  static bool UseAdjacentCatalog(){
+   var path=Path.Combine(adjacent,"catalog.json");
+   if(!File.Exists(path))return false;
+   var items=new System.Web.Script.Serialization.JavaScriptSerializer().Deserialize<Theme[]>(File.ReadAllText(path));
+   // Upgrading beside the old Jupiter-only ZIP should still offer the library.
+   return items==null||items.Length!=1||items[0]==null||items[0].Id!="jupiter";
+  }
   static readonly Lazy<string> prepared = new Lazy<string>(Prepare);
   internal static string ThemesDirectory {get{return prepared.Value;}}
+
+  internal static bool UsesAdjacent {get{return hasLocalCatalog;}}
 
   static string Prepare(){
    if(hasLocalCatalog)return adjacent;

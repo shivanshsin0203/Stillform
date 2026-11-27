@@ -2,7 +2,7 @@
 
 The public Windows release includes **Jupiter in Rotation**. It uses Hubble imagery credited to NASA’s Goddard Space Flight Center and the Space Telescope Science Institute, including frame 121 of the original still sequence. [NASA visualization](https://svs.gsfc.nasa.gov/12021/) · [Original UHD frame](https://svs.gsfc.nasa.gov/vis/a010000/a012000/a012021/frames/3840x2160_16x9_60p/Jupiter01/Jupiter01-10_02_15.0121.png)
 
-The development library contains 49 entries across six collections. The entries below credit the sources listed in the development catalog. The 48 MotionBGs packs are linked to their publishers. Obtain the relevant rights before redistributing third-party media.
+The Windows app offers 49 wallpapers across six collections. Choosing **Download full library** retrieves 48 packs directly from MotionBGs for personal use. The pages below credit each source. Obtain the relevant rights before redistributing third-party media.
 
 ## Dark anime
 
