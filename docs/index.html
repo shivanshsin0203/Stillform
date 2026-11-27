@@ -12,7 +12,6 @@
   <title>Stillform · Windows Desktop Studio</title>
   <link rel="icon" href="assets/stillform.ico">
   <link rel="stylesheet" href="style.css">
-  <script src="catalog.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -22,7 +21,7 @@
       <a class="brand" href="#main"><img src="assets/mark.png" alt="" width="32" height="32">Stillform</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
       <nav aria-label="Main navigation" id="navlinks">
-        <a href="#features">Features</a><a href="#gallery">Wallpapers</a><a href="#performance">Performance</a><a href="#guide">Quick start</a><a class="nav-download" href="https://github.com/shivanshsin0203/Stillform/releases/download/v4.0.0/Stillform-Windows-x64.exe">Download</a>
+        <a href="#features">Features</a><a href="#performance">Performance</a><a href="#guide">Quick start</a><a class="nav-download" href="https://github.com/shivanshsin0203/Stillform/releases/download/v4.0.0/Stillform-Windows-x64.exe">Download</a>
       </nav>
     </div>
   </header>
@@ -48,12 +47,12 @@
         </figure>
       </div>
     </section>
-    <div class="spec-band">
+    <div class="spec-band" id="gallery">
       <div class="wrap spec-grid">
         <div><strong>3840 × 2160</strong><span>Included wallpaper resolution</span></div>
         <div><strong>Still / Live</strong><span>Two ways to set the scene</span></div>
         <div><strong>Four typefaces</strong><span>Pick your desktop clock</span></div>
-        <div><strong>One click</strong><span>Restore your desktop</span></div>
+        <div><strong>49 wallpapers</strong><span>6 development collections</span></div>
       </div>
     </div>
     <section class="wrap section" id="features">
@@ -65,16 +64,6 @@
         <article><span class="feature-icon" aria-hidden="true">◇</span><h3>Hide desktop icons</h3><p>Give the wallpaper the whole desktop. Restore brings the icons back with your files and their positions intact.</p></article>
         <article><span class="feature-icon" aria-hidden="true">↶</span><h3>Restore from the tray</h3><p>See the applied scene, edit it, browse, restore, or quit. A session helper releases the temporary shell changes when the app exits.</p></article>
         <article><span class="feature-icon" aria-hidden="true">ϟ</span><h3>Battery-aware playback</h3><p>The desktop uses the matching still on battery, on lock or suspend, or while a maximized or fullscreen app covers it.</p></article>
-      </div>
-    </section>
-    <section class="gallery-section" id="gallery">
-      <div class="wrap section">
-        <div class="section-head"><div><p class="eyebrow"><span></span> Wallpapers</p><h2>Find your next scene.</h2></div><p>Jupiter ships with the public build. Browse all 49 development entries by collection and open the other wallpapers on their publishers’ pages.</p></div>
-        <div class="collection-filters" id="filters" aria-label="Filter wallpaper collection"></div>
-        <div id="wallpapers" class="wallpapers"></div>
-        <div class="gallery-bottom"><p id="gallery-count" role="status"></p><button type="button" class="button quiet" id="gallery-more">Show more wallpapers</button></div>
-        <p class="fine">Collection art illustrates each genre. The linked publisher pages show the original theme artwork.</p>
-        <noscript><p>Enable JavaScript to filter the catalog. <a href="https://svs.gsfc.nasa.gov/12021/">View the included Jupiter wallpaper</a>.</p></noscript>
       </div>
     </section>
     <section class="wrap section" id="download">
@@ -162,7 +151,7 @@
       <details><summary>Why is Live mode showing a still?</summary><p>Check whether the laptop is on battery or an app covers the primary desktop. Windows N editions may also need the Media Feature Pack. Live playback depends on Windows’ ability to decode the video.</p></details>
       <details><summary>What if the wallpaper disappears after a display change?</summary><p>Open Stillform and reapply the scene after Explorer restarts or you reconnect a monitor.</p></details>
       <details><summary>How do I reopen the studio after hiding the tray?</summary><p>Run Stillform.exe again. The existing studio opens so you can edit or restore the desktop.</p></details>
-      <details><summary>What’s included in the public download?</summary><p>Both the one-file executable and the ZIP include the Windows studio and NASA’s Jupiter in Rotation wallpaper in Still and Live. The other development themes are linked in the gallery.</p></details>
+      <details><summary>What’s included in the public download?</summary><p>Both the one-file executable and the ZIP include the Windows studio and NASA’s Jupiter in Rotation wallpaper in Still and Live.</p></details>
     </div></section>
   </main>
   <footer class="wrap">
@@ -170,10 +159,5 @@
     <p><a href="https://svs.gsfc.nasa.gov/12021/">Jupiter by NASA Goddard / STScI</a> · <a href="https://motionbgs.com/">MotionBGs wallpaper sources</a> · <a href="assets/Audiowide-OFL.txt">Audiowide / SIL OFL</a>. Third-party artwork retains its original rights. Stillform source is published without a public software license.</p>
     <a href="https://github.com/shivanshsin0203/Stillform">GitHub</a>
   </footer>
-  <dialog id="wallpaper-preview" aria-labelledby="preview-title">
-    <button type="button" class="close-dialog" aria-label="Close wallpaper preview">×</button>
-    <img id="preview-image" alt="">
-    <div class="dialog-content"><p class="eyebrow" id="preview-group"></p><h2 id="preview-title"></h2><p id="preview-description"></p><a class="button primary" id="preview-source" href="https://svs.gsfc.nasa.gov/12021/">Open publisher page</a><video id="preview-video" controls muted playsinline loop preload="none" poster="assets/jupiter-scene.webp" hidden><source src="assets/jupiter-preview.mp4" type="video/mp4"></video></div>
-  </dialog>
 </body>
 </html>
