@@ -23,6 +23,15 @@ The executable is unsigned. Each release includes a SHA-256 checksum. To check a
 - **Desktop icons** — Hide icons while a theme is active and restore their previous visibility when you finish.
 - **Playback** — Live mode falls back to the still on battery, under a maximized or fullscreen app, and during lock or suspend. Still mode uses the single image. Memory use varies with display size, video decoding, and whether the studio is open.
 
+## Measured memory use
+
+| Jupiter wallpaper mode | Private working set |
+| --- | ---: |
+| Still | 199–201 MiB |
+| Live | 766–837 MiB |
+
+These are six readings taken 5–30 seconds into each mode on one Windows 11 build 26200 machine. An isolated benchmark loaded the release with the studio hidden, the 3840 × 2160 Jupiter asset, and a 1920 × 1080 output. The readings cover the process's private working set. Graphics memory, Explorer, and the optional taskbar helper are outside that measurement. Hardware, display size, decoding, and studio previews affect the result.
+
 ## Build from source
 
 On Windows x64 with .NET Framework 4.8, clone the repository or extract its source archive. From the repository root in PowerShell, run:
